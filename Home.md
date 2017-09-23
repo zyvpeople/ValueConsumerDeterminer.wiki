@@ -68,11 +68,13 @@ class DogViewFactory implements ValueViewFactory<Dog> {
 
 4. Build ValueConsumerDeterminer object that hold all necessary mapping data by using ValueConsumerDeterminerBuilder class.
 
+```
 ValueConsumerDeterminer<Object, ValueViewFactory> determiner = ValueConsumerDeterminerBuilder
                 .create(ValueViewFactory.class)
                 .withClass(Cat.class, new CatViewFactory())
                 .withClass(Dog.class, new DogViewFactory())
                 .build();
+```
 
 If you forget to add mapping logic - application will crash. To prevent it you can use **.withDefault** methods to provide some default view.
 If .withClass is not enough you can use additional methods like **.withReference** and **.withEquality**.
