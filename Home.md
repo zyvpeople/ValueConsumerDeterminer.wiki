@@ -82,7 +82,8 @@ If .withClass is not enough you can use additional methods like **.withReference
 5. Pass ValueConsumerDeterminer to ValueRecyclerViewAdapter. (If you have your own adapter you can use special class for these purposes in your adapter - **RecyclerViewValueConsumerDeterminer**). 
 
 ```
-ValueRecyclerViewAdapter<Object> adapter = new ValueRecyclerViewAdapter<>(determiner);        adapter.setValues(values);
+ValueRecyclerViewAdapter<Object> adapter = new ValueRecyclerViewAdapter<>(determiner);
+adapter.setValues(values);
 recyclerView.setAdapter(adapter);
 ```
 
