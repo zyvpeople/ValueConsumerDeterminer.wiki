@@ -6,7 +6,7 @@ ValueConsumerDeterminer library will help you to dynamically bind your list of d
 
 **Structure**
 
-* Core
+* [Core](https://github.com/zyvpeople/ValueConsumerDeterminer/wiki/Core)
 * RecyclerViewAdapter
 * PagerAdapter
 * ViewGroup
